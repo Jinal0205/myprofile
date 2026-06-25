@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Jinal Vala Portfolio",
+  "description": "A premium, modern, minimalist, and highly responsive portfolio website for Jinal Vala, an aspiring AI Engineer, Generative AI enthusiast, and Data Analytics professional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
